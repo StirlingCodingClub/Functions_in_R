@@ -2,7 +2,7 @@
 title: "An introduction functions in R"
 subtitle: "https://bradduthie.github.com/talks/R_functions.pdf"
 author: "Brad Duthie (alexander.duthie@stir.ac.uk)"
-date: "06 December 2023"
+date: "27 November 2024"
 output:
   beamer_presentation: default
 header-includes:
