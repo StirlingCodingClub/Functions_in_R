@@ -11,7 +11,7 @@
 
 <meta name="author" content="Brad Duthie" />
 
-<meta name="date" content="2025-12-03" />
+<meta name="date" content="2026-12-09" />
 
 <title>Functions in R</title>
 
@@ -351,8 +351,9 @@ display: none;
 
 
 <h1 class="title toc-ignore">Functions in R</h1>
+<h3 class="subtitle">PDF Version: <a href="https://stirlingcodingclub.github.io/getting_started/notes.html" class="uri">https://stirlingcodingclub.github.io/getting_started/notes.html</a></h3>
 <h4 class="author">Brad Duthie</h4>
-<h4 class="date">3 December 2025</h4>
+<h4 class="date">09 December 2026</h4>
 
 </div>
 
@@ -668,15 +669,16 @@ there almost never any need for it once you know how to use a loop.
 Nevertheless, we can run the function to see the output.</p>
 <pre class="r"><code>new_rec1 &lt;- recursive_function(stop_number = 4, interval = 1:10);
 return(new_rec1);</code></pre>
-<pre><code>##  [1] 6 5 2 8 1 2 7 7 9 1 8 3 4</code></pre>
+<pre><code>##  [1]  8 10  6  9 10  3  3  3  5  9  2  7  4</code></pre>
 <p>We can try it again.</p>
 <pre class="r"><code>new_rec2 &lt;- recursive_function(stop_number = 4, interval = 1:10);
 return(new_rec2);</code></pre>
-<pre><code>## [1] 7 7 4</code></pre>
+<pre><code>##  [1]  6  2  5  5  6  5  2 10  6  3  5  1  3  1  7  5  8  7  8  3  7  8 10  8  3
+## [26]  2  8  5  7  9  2  5  1  4</code></pre>
 <p>One more time.</p>
 <pre class="r"><code>new_rec3 &lt;- recursive_function(stop_number = 4, interval = 1:10);
 return(new_rec3);</code></pre>
-<pre><code>## [1] 8 7 7 6 1 4</code></pre>
+<pre><code>## [1] 8 5 2 1 4</code></pre>
 <p>Note that we get a different answer each time, with a vector of
 varying lengths.</p>
 </div>
