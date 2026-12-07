@@ -1,7 +1,6 @@
 ---
 title: "Functions in R"
 author: "Brad Duthie"
-subtitle: "PDF Version: https://stirlingcodingclub.github.io/getting_started/notes.html"
 date: "09 December 2026"
 output:
   html_document: default
